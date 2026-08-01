@@ -1,4 +1,4 @@
-# Stock Insight Dashboard
+# InvestSense (Stock Insight Dashboard)
 
 AI-powered financial analytics dashboard with anomaly detection, technical
 indicator analysis, and plain-English AI-generated insights. Supports both
